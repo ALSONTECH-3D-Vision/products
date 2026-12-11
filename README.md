@@ -11,7 +11,6 @@ Our products combine advanced imaging technologies, intelligent algorithms, and 
 ## Language
 
 - [English](#english)
-- [简体中文](#简体中文)
 - [日本語](#日本語)
 
 ---
@@ -80,75 +79,6 @@ For product inquiries and technical consultation:
 **Email:** marketing@alsontech.com
 
 **Website:** https://en.alsontech.com/
-
----
-
-## 简体中文
-
-### 产品体系
-
-ALSONTECH 提供多系列工业 3D 视觉相机及相关技术产品，面向机器人自动化、智能制造和工业检测等应用场景。
-
-产品融合先进成像技术、智能算法与工业级设计，为复杂工业环境提供可靠的三维视觉感知能力。
-
-### 1. 激光 3D 相机
-
-面向工业应用的激光 3D 相机，支持高精度三维成像、物体识别与机器人定位。
-
-- [06A 系列 高速线扫激光 3D 相机](https://www.alsontech.com/products/laser-industrial-3d-camera.html)
-- [A 系列 双目线扫激光 3D 相机](https://www.alsontech.com/products/binocular-laser-industrial-3d-camera.html)
-
-典型应用包括：
-- 随机无序抓取
-- 机床上下料
-- 拆垛与码垛
-- 工业零部件搬运
-- 仓储物流自动化
-
-### 2. 结构光 3D 相机
-
-面向工业三维测量、物体识别和空间感知的结构光 3D 相机，支持多种需要三维数据采集的自动化与检测应用。
-
-- [C 系列 大视野面扫光栅结构光 3D 相机](https://www.alsontech.com/products/structured-light-industrial-3d-camera.html)
-
-### 3. 3D 激光轮廓仪
-
-用于获取物体表面轮廓及尺寸信息，支持工业测量、质量检测等应用需求。
-
-- [B 系列 3D 激光轮廓仪](https://www.alsontech.com/products/3d-laser-profiler.html)
-
-### 4. 特种 3D 相机
-
-针对特殊工业环境及应用需求开发的 3D 视觉产品。
-
-- [线扫激光防爆 3D 相机](https://www.alsontech.com/products/explosion-proof-industrial-3d-camera.html)
-- [汽车行业专用 3D 相机](https://www.alsontech.com/products/automotive-industrial-3d-camera.html)
-
-### 5. 3D 视觉软件
-
-ALSONTECH 提供 3D 视觉软件及配套技术，支持相机配置、三维数据处理、物体识别和机器人应用集成。
-
-- [3D 视觉软件平台](https://www.alsontech.com/product/3d-vision-software.html)
-
-### 工业应用
-
-ALSONTECH 3D 视觉产品面向以下工业应用：
-
-- 机器人无序抓取
-- 机床上下料
-- 拆垛与码垛
-- 汽车制造
-- 金属加工
-- 仓储物流自动化
-- 三维测量与检测
-
-### 联系我们
-
-如需产品咨询或技术支持，请联系：
-
-**邮箱：** marketing@alsontech.com
-
-**官网：** https://www.alsontech.com/
 
 ---
 
